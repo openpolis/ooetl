@@ -18,7 +18,7 @@ be delegated to methods in the ETL object.
 """
 import json
 from abc import ABCMeta, abstractmethod
-from collections import Iterable
+from collections.abc import Iterable
 import logging
 import logging.config
 import os
